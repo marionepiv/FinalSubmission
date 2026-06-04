@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marion Epivent Portfolio MAP</title>
+    <link rel="stylesheet" href="Styleportfolio.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="icon" href="Images-portfolio/SCHEMA OEUIL.png" type="image/png">
+    <section>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Russo+One&display=swap" rel="stylesheet">
+    </section>
+    <section>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&display=swap" rel="stylesheet">
+    </section>
+    <section>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    </section>
+</head>
+<body>
+    <div class="banner">
+        <div class="bannertext">
+            <h1 class="bigtext russo-one-regular"><a href="about.html">MARION<br>EPIVENT</a></h1>
+            <h2 class="undbigtext bitcount-grid-double-POINT">Architecture</h2>
+        </div>
+        <figure>
+            <img src="Images-portfolio/Perso portfolio.jpg" alt="Drawing of People" style="width:100%">
+        </figure>
+        <ul class="bannertext roboto-classic summarybanner">
+            <li> <a href="index.html#quays">Bathing on the quays of the Saône </a></li><br>
+            <li> <a href="index.html#homes">The five homes</a></li><br>
+            <li> <a href="index.html#exist">Designing with what exists</a></li><br>
+            <li> <a href="index.html#personnal">Personal productions</a></li><br>
+        </ul>
+        <div class="footerbanner roboto-classic bold">
+            <p><a href="about.html">ABOUT</a></p>
+            <p><a href="index.html">WORK</a></p>
+            <p><a href="map.html">MAP</a></p>
+            <p><a href="contact.html">CONTACT</a></p>  
+        </div>  
+        
+    </div>
+<div class="bannerglobalmap">
+        <div id="map"></div>
+        <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+        <script>
+document.addEventListener('DOMContentLoaded', function () {
+  const projects = [
+    {
+      name: "Bathing on the quays of the Saône",
+      location: "Lyon, France",
+      lat: 45.761695,
+      lng: 4.829036,
+      desc: "Public bath",
+      year: "2023"
+    },
+    {
+      name: "The five homes",
+      location: "Lyon, France",
+      lat: 45.784469,
+      lng: 4.823056,
+      desc: "Bioclimatic houses",
+      year: "2023"
+    },
+    {
+      name: "Designing with what exists",
+      location: "Lyon, France",
+      lat: 45.777198,
+      lng: 4.804122,
+      desc: "Rehabilitation of an old factory",
+      year: "2024"
+    }
+  ];
+ 
+  const map = L.map('map', { scrollWheelZoom: false });
+ 
+  L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', {
+    attribution: '© OpenStreetMap © CartoDB',
+    subdomains: 'abcd',
+    maxZoom: 19
+  }).addTo(map);
+ 
+  const icon = L.divIcon({
+    className: '',
+    html: '<div class="marker-dot"></div>',
+    iconSize: [14, 14],
+    iconAnchor: [7, 7],
+    popupAnchor: [0, -12]
+  });
+ 
+  projects.forEach(p => {
+    const popup = `
+      <div class="popup-inner">
+        <p class="popup-title">${p.name}</p>
+        <p class="popup-desc">${p.desc}</p>
+        <p class="popup-meta">${p.location} · ${p.year}</p>
+      </div>`;
+    L.marker([p.lat, p.lng], { icon }).addTo(map).bindPopup(popup, { maxWidth: 230 });
+  });
+ 
+  const bounds = L.latLngBounds(projects.map(p => [p.lat, p.lng]));
+  map.fitBounds(bounds, { padding: [60, 60] });
+});
+</script>
+</div>
+</body>
+</html>
+       

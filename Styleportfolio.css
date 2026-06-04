@@ -1,0 +1,390 @@
+
+
+/*FONT*/
+.russo-one-regular {
+  font-family: "Russo One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+
+.bitcount-grid-double-POINT {
+  font-family: "Bitcount Grid Double", system-ui;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:
+    "slnt" 0,
+    "CRSV" 0.5,
+    "ELSH" 0,
+    "ELXP" 0;
+}
+
+
+.roboto-classic {
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+/*BANNER*/
+
+.banner {
+display: flex;
+  position: fixed;
+  flex-direction: column;
+  justify-content: space-between;
+  top: 0;
+  left: 0;
+  width: 30%;
+  height: 100vh;
+  color: black;
+  z-index: 1000;
+padding:  40px 0px 40px;
+box-sizing: border-box;
+overflow: hidden;
+}
+
+
+
+
+.bannertext {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    flex: 0 0 auto;
+    align-items: center;
+    color:black;
+    margin: 0;
+    padding: 0;
+}
+
+
+.bigtext {
+    font-size:400%;
+    margin: 0;
+}
+
+.bigtext a {
+    color: black;
+    text-decoration: none;
+}
+.bigtext a:hover {
+    color: grey;
+}
+
+.undbigtext {
+    font-size: 200%;
+    margin: 0;
+}
+
+.summarybanner{
+    display: flex;
+    flex-direction: column;
+    list-style: none;
+    font-weight: 400;
+    padding: 0;
+    margin:0;
+    flex:1;
+    justify-content: center;
+    text-transform: uppercase;
+    font-size: medium;
+}
+
+.bold {
+    font-weight: bolder;
+}
+
+.footerbanner{
+    display: flex;
+    justify-content: center;
+    align-items:first baseline;
+    gap: 50px;
+    margin: 0;
+    color: black;
+    flex:0 0 auto;
+    
+}
+
+.footerbanner a {
+    color: black;
+    text-decoration: none;
+}
+
+.footerbanner a:visited {
+    color: black;
+    text-decoration:underline;
+}
+
+.footerbanner a:hover {
+    color: grey;
+}
+
+
+
+
+
+
+
+/*MAINBANNER*/
+
+
+.bannerglobal {
+    position: relative;
+    top:0;
+    left:30%;
+    width:70%;
+    height:100%;
+    
+}
+
+/*SUMMARY*/
+
+.blocksummary {
+    padding-top: 500px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+}
+
+.Itemsummaryblock {
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+    width: 20%;
+    color: black;
+    margin: 0;
+    padding: 0;
+
+    text-transform: uppercase;
+    overflow-wrap: break-word;
+}
+
+
+.numbersummary {
+    font-size: 400%;
+    margin: 0;
+}
+
+.textsummary{
+    font-size: 100%;
+    margin: 0;
+}
+
+
+.summarybanner a {
+    color: black;
+    text-decoration: none;
+}
+
+.summarybanner a:hover {
+    color: grey
+}
+
+.summarybanner a:visited {
+    text-decoration: underline;
+}
+
+/*PROJECT PRESENTATION*/
+
+
+.biggroupproject {
+    margin-right: 100px;
+    margin-left: 100px;
+    padding-bottom: 100px;
+}
+
+.numberproject{
+    font-size: 600%;
+}
+
+.projecttitle{
+    font-size: 120%;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.ligne{
+    display: flex;
+    align-items:first baseline;
+    gap: 10px;
+}
+
+.projectintroblock {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+}
+
+
+.projectintroitem {
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+    width: 45%;
+    color: black;
+    margin: 0;
+    padding: 0;
+    min-width: none;
+    overflow-wrap: break-word;
+}
+
+.projectphotoblock {
+    padding-top: 30px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0px;
+    justify-content: center;
+}
+
+.projectphotoitem {
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+    width: 33%;
+    color: black;
+    margin: 0;
+    padding: 0;
+    
+}
+
+.blockphotoproject {
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+    width: 20%;
+    height: 400px;
+    color: black;
+    margin: 0;
+    padding: 0;
+    text-transform: uppercase;
+}
+
+figcaption {
+    font-style: oblique;
+}
+
+/*ABOUT*/
+
+
+
+
+.bannerglobalabout {
+    margin-left: 30%;
+    width: 70%;  
+    display: flex;
+    flex-direction: column;
+    justify-content: center;  
+    align-items: center;      
+    min-height: 100vh;  
+    text-align: center;
+    gap: 20px;
+    
+}
+
+.textabout {
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+    margin-left: 300px;
+    margin-right: 300px;
+}
+
+
+/*Map*/
+
+
+.bannerglobalmap {
+    box-sizing: border-box;
+    margin-left: 30%;
+    width: 70%;
+    padding: 0;
+}
+
+#map {
+    width: 100%;
+    height: 100vh;
+}
+
+
+.leaflet-popup-content-wrapper {
+      border-radius: 10px !important;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.10) !important;
+      border: 1px solid #e0dfd8;
+    }
+ 
+.leaflet-popup-content {
+      margin: 0 !important;
+      width: 210px !important;
+    }
+ 
+.popup-inner { padding: 14px; }
+ 
+.popup-title {
+      font-size: 14px;
+      font-weight: 500;
+      color: #1a1a1a;
+      margin-bottom: 6px;
+    }
+ 
+.popup-desc {
+      font-size: 12px;
+      color: #666;
+      line-height: 1.5;
+    }
+ 
+.popup-meta {
+      font-size: 11px;
+      color: #aaa;
+      margin-top: 6px;
+    }
+ 
+.marker-dot {
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: #1a1a1a;
+      border: 2.5px solid #fff;
+      box-shadow: 0 1px 5px rgba(0,0,0,0.25);
+    }
+
+
+    /*ZOOM*/
+
+.zoomable {
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.zoomable:hover {
+    transform: scale(1.05);
+}
+
+#lightbox {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.85);
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+#lightbox img {
+    max-width: 90%;
+    max-height: 90%;
+    box-shadow: 0 0 20px rgba(255,255,255,0.3);
+}
+
+/*CONTACT*/
+#confirmation {
+    margin-top: 15px;
+    font-weight: bold;
+    color: green;
+}
